@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "shell": 1,
-  "sha256": "db163e15f10aabfff48c992c2b745c77c390a94ae6a3abc4a9eced64f0fc76e3",
-  "notes": "The game now updates itself.",
+  "sha256": "9e96fca0c1a8822dd92291ec34fb707f72bc4729a0da53551e54d060d1d73669",
+  "notes": "A career with three divisions and bosses, the gauntlet, 41 new parts, superheavyweights, three arenas, and realistic driving.",
   "app_url": "",
   "fingerprint": "954054474123e21f2d64b861c70651e5c714553ce613f502b49fd9b17caebde4"
 }
