@@ -1,8 +1,8 @@
 {
-  "version": "0.4.0",
+  "version": "0.4.1",
   "shell": 1,
-  "sha256": "9e96fca0c1a8822dd92291ec34fb707f72bc4729a0da53551e54d060d1d73669",
-  "notes": "A career with three divisions and bosses, the gauntlet, 41 new parts, superheavyweights, three arenas, and realistic driving.",
+  "sha256": "0b7fab1428fe1b6f1a0cc8cccd35fe355d159b551d1663dd23b7417063e8518f",
+  "notes": "Spikes on pneumatic rams stay in place while you turn. Backing out now frees you when your spikes are stuck under the other robot. In the workshop: a clear see-through hull, and a view from below (F) for placing parts on the bottom.",
   "app_url": "",
   "fingerprint": "954054474123e21f2d64b861c70651e5c714553ce613f502b49fd9b17caebde4"
 }
